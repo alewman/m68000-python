@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Fetch the pinned SingleStepTests 68000 corpora into tests/68000_test_vectors/.
 
 The primary corpus is SingleStepTests/m68000 (MIT, generated from MAME's

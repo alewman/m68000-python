@@ -1,4 +1,6 @@
-/* A one-instruction driver around Musashi (Karl Stenerud, MIT).
+/* SPDX-License-Identifier: MIT
+ *
+ * A one-instruction driver around Musashi (Karl Stenerud, MIT).
  *
  * Musashi is a hand-written 680x0 interpreter with its own lineage: it does
  * not model the prefetch queue, the order of bus transactions, or the

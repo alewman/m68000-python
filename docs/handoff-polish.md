@@ -1,5 +1,14 @@
 # Handoff: polish `m68000-python` to the z80-python bar
 
+> **Historical brief, items done/left as of 2026-12-02.** Items 1-8 are done
+> (the polish round merged on 2026-09-26). Item 9, the conformance kit, was
+> deferred by decision 2 but is done too: it shipped in 0.1.0 (2026-10-09,
+> CHANGELOG "Added"). Nothing in this brief is left. Kept as the record of
+> the round; the current state is in the README and CHANGELOG. Commit hashes
+> below predate the history reset of 2026-11-20 and no longer resolve, the
+> `v0.1.0` tag and GitHub release no longer exist, and the PyPI 0.1.0 files
+> are yanked (CHANGELOG [Unreleased]).
+
 Written 2026-09-25 after a full read of the core, the tooling, the docs,
 the tests and the CI, with the suite run (579 passed in 20 s on CPython
 3.14, ruff check and format clean, CI green on `main` at `44c26f0`) and

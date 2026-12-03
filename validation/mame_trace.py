@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Read a MAME 0.285 ``error.log`` lockstep trace (docs/mame-oracle.md).
 
 Two kinds of line come out of the Lua script in ``lockstep.lua``:

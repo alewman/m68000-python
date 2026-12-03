@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Run SingleStepTests/m68000 files against the core and summarize.
 
     python scripts/run_corpus.py NOP MOVE.q          # named files

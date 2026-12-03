@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """The line-command debugger: every command, the number grammar, the text-stream loop."""
 
 from __future__ import annotations

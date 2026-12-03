@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """The opcode map: every first word decodes to exactly one handler."""
 
 import os

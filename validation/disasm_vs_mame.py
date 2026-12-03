@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Compare the disassembler with MAME 0.285's on every instruction a trace ran.
 
     python validation/disasm_vs_mame.py altbeast [--tag 30s]

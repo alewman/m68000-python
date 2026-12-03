@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Readers for the two SingleStepTests 68000 corpora.
 
 ``read_m68000(path)`` parses a SingleStepTests/m68000 ``*.json.bin`` file

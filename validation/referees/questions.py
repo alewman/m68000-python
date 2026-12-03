@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Put each open question of docs/history/worklog.md and docs/coverage.md to the referees.
 
     python validation/referees/questions.py            # every question

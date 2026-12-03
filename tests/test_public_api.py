@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """The documented consumer-facing API: exports, the embedding contract, CPUState."""
 
 from __future__ import annotations

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """DebugSession: stepping, breakpoints, watchpoints, history, targets, evidence values."""
 
 from __future__ import annotations

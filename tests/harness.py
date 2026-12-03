@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Run one corpus case on the core and list every difference.
 
 The host here is the corpus's: a sparse RAM of 16-bit words, every bus access

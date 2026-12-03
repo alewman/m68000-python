@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Smoke-test the installed m68000-python package, from outside the source tree.
 
     python scripts/smoke_installed_package.py

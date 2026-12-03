@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Write the committed conformance manifests and their reference traces.
 
     python examples/conformance/build.py

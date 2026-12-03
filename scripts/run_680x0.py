@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Run SingleStepTests/680x0 against the core as a detector (rung 5) and sort the results.
 
     python scripts/run_680x0.py                  # every file

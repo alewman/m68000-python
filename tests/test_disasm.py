@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """The disassembler: every word, MAME's spelling, ranges, and the byte form's checks."""
 
 from __future__ import annotations

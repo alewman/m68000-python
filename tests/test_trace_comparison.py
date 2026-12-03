@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Traces: JSON Lines persistence, validation, and first-divergence diagnosis."""
 
 from __future__ import annotations

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Reproducible microbenchmarks for the pure-Python 68000 instruction core.
 
     python benchmarks/m68000_core_benchmark.py [--workload base] [--json out.json]

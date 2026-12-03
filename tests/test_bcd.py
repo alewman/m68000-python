@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Rung 2: ABCD, SBCD and NBCD over every input, against the T1 BCD tables.
 
 flamewing/68k-bcd-verifier (GPL-3.0, commit 39a01be528b0744302bf1dc9b3463fc22a3fc45f,

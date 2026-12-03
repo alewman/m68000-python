@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Lockstep the core against a MAME 0.285 trace of a real game (rung 4).
 
     python validation/lockstep.py record genesis ROM.zip --seconds 20

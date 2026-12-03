@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Calibrate a referee against a corpus: how often it agrees, field by field, per file.
 
     python validation/referees/calibrate.py winuae                 # every gate file

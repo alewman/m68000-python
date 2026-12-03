@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """The SingleStepTests/m68000 gate (T3, MAME 0.285 microcode-derived).
 
 Every case of every file in ``GATED`` must match on registers, SR, USP, SSP,

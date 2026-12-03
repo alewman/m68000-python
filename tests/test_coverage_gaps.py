@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """The gaps the coverage report found, where the manuals decide the answer.
 
 docs/coverage.md is the map: which of the 45,815 defined opcode words the

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Behaviour pinned by running WinUAE's CPU-tester core, inside its hardware-checked scope.
 
 WinUAE's CPU tester (tonioni/WinUAE, the 68000 core its generator emits for

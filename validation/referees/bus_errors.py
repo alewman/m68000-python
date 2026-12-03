@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Bus errors: the core against WinUAE's tester core, over the gate's own states.
 
     python validation/referees/bus_errors.py                 # every gate file

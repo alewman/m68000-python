@@ -10,6 +10,12 @@ Provenance rewrite (audit wave 2, 2026-11-19; docs/provenance.md). Every gate
 gives the numbers it gave before; the one behaviour change is in a bus-error
 frame, outside the contract (below).
 
+The published 0.1.0 artefacts (the PyPI wheel and sdist, built from the
+`v0.1.0` tag, `f557abf`) predate this rewrite: they hold what it removed
+(docs/provenance.md). The history was reset on 2026-11-20; on 2026-12-02 the
+tag and the GitHub release no longer exist on GitHub, and both PyPI files are
+yanked ("mit vs copyleft cleanup").
+
 ### Changed
 
 - **The WinUAE referee is found as
@@ -51,7 +57,9 @@ frame, outside the contract (below).
   68020's 32-bit form, are defined on the 68000 by the PRM.
 - Documents no longer quote WinUAE code; each behaviour is stated in prose
   with its permitted source. `SPDX-License-Identifier: MIT` headers and a
-  NOTICE file are added.
+  NOTICE file are added; since 2026-12-02 every code, test, script, example
+  and CI file carries the header, and the README's links point at `main`
+  instead of the `v0.1.0` tag.
 
 ### Removed
 

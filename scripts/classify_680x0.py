@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Sort every SingleStepTests/680x0 disagreement into a named cause (rung 5).
 
     python scripts/classify_680x0.py            # all 124 files, a table of causes

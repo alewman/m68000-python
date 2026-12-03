@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """``M68000CPU.step_clocks``: where in a step each bus access falls.
 
 A board host needs the clock at which each access happens inside an

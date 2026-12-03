@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Readability contract for the instruction core, enforced the way correctness is.
 
 The correctness claim is checked mechanically against external oracles.

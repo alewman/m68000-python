@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """The smallest complete host: RAM, the two reset vectors, and nothing else on the bus.
 
 The CPU takes its bus as four callables over a 24-bit address space.  A

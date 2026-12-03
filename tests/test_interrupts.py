@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Rung 6: interrupts, trace ordering and STOP, as scenarios (UM 6.3.2-6.3.8).
 
 No external oracle exists for these at instruction level.  The claim is

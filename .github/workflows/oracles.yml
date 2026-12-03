@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 # The evidence CI cannot rerun on every push: the Musashi referee built from
 # its pinned source and calibrated against the gate (the WinUAE referee is a
 # separate local GPL tool), the second corpus as a detector,

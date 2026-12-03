@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """What the test corpora actually reach, in encodings and in behaviour.
 
 "317,500 cases pass" is a count, not a map.  This script builds the map, in

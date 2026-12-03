@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """The benchmark harness runs every workload and writes machine-readable results."""
 
 import json

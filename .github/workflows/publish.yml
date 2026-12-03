@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 # Build, check and publish m68000-python to PyPI with Trusted Publishing
 # (OIDC): no stored token.  PyPI must know this repository, this workflow
 # file and the `pypi` environment as the project's publisher (Aubrey

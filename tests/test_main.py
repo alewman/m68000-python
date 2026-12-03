@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """``python -m m68000_python``: loading images, the start address, the batch commands."""
 
 from __future__ import annotations

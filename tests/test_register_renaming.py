@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Every defined first word behaves as its register-renamed twin (a metamorphic test).
 
 The gate corpus executes 38,019 of the 45,815 defined first words and the

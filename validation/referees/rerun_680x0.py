@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Re-derive the 680x0 disagreement table by running WinUAE on the cases.
 
     python validation/referees/rerun_680x0.py                # all 124 files

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """A host that raises an interrupt: the level on IPL, the acknowledge, the handler, RTE.
 
 The processor sees interrupts as a level the host sets between steps with

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Write the committed reference trace: examples/reference_trace.jsonl.
 
     python examples/reference_trace.py

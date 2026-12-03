@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Tests written for the mutants that survived the whole suite (docs/mutation.md).
 
 scripts/mutate.py seeds one semantic change at a time into a copy of the
